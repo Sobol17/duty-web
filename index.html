@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Duty Web</title>
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#hero">Duty Web</a>
+        <nav class="primary-nav" aria-label="Главное меню">
+          <ul>
+            <li><a href="#about">О компании</a></li>
+            <li><a href="#inventory">Инвентарь</a></li>
+            <li><a href="#benefits">Преимущества</a></li>
+          </ul>
+        </nav>
+        <button class="header-btn accent-btn" type="button">
+          Оставить заявку
+        </button>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span class="sr-only">Открыть меню</span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <div class="menu-content">
+        <div class="menu-top">
+          <a class="logo" href="#hero">Duty Web</a>
+          <button class="menu-close" type="button" aria-label="Закрыть меню">
+            ×
+          </button>
+        </div>
+        <ul>
+          <li><a href="#about">О компании</a></li>
+          <li><a href="#inventory">Инвентарь</a></li>
+          <li><a href="#benefits">Преимущества</a></li>
+        </ul>
+        <button class="accent-btn" type="button">Оставить заявку</button>
+      </div>
+    </div>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="container hero-inner">
+          <div class="hero-text">
+            <h1>
+              Видеореклама в Connected TV<br />
+              и Instream Web
+            </h1>
+            <p class="description">
+              Duty Web — партнёр для брендов и агентств, которым важен не только
+              охват, но и качество контакта с аудиторией.
+            </p>
+            <div class="tags" role="list">
+              <span role="listitem"
+                >Премиальный инвентарь CTV и Instream Web</span
+              >
+              <span role="listitem">Бренд-сейф среда и точные площадки</span>
+            </div>
+            <div class="hero-actions">
+              <a href="#form" class="accent-btn" type="button"
+                >Оставить заявку</a
+              >
+            </div>
+          </div>
+          <figure class="hero-media" aria-label="illustration">
+            <img class="hero-media__img" src="assets/images/ctv.png" alt="" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container about-container">
+          <header class="section-header">
+            <h2>Кто мы такие</h2>
+          </header>
+          <article class="text-card main-text is-open" data-accordion>
+            <button class="text-card__toggle" type="button" aria-expanded="true" aria-controls="about-accordion-content">
+              <blockquote>
+                Мы специализируемся на премиальном видеотрафике и помогаем брендам
+                и агентствам размещать рекламу там, где её действительно смотрят.
+              </blockquote>
+              <span class="text-card__icon" aria-hidden="true"></span>
+            </button>
+            <div class="text-card__accordion-content" id="about-accordion-content">
+              <p>
+                Поставщик качественного инвентаря в Connected TV и Instream
+                Web.Работаем с отобранными площадками и экосистемами, обеспечивая
+                безопасное окружение, высокие показатели досмотра и прозрачную
+                аналитику.
+              </p>
+              <p>
+                <span class="green">Наша задача</span> — не просто отдать показы,
+                а помочь построить устойчивую стратегию видеорекламы: от выбора
+                инвентаря и форматов до оценки эффективности и рекомендаций по
+                оптимизации.
+              </p>
+            </div>
+          </article>
+          <img class="about__img" src="assets/images/about.png" alt="" />
+        </div>
+      </section>
+
+      <section class="section inventory" id="inventory">
+        <div class="container">
+          <header class="section-header">
+            <h2>Премиальный видеоинвентарь</h2>
+            <blockquote class="inventory-blockquote main-text">
+              Два ключевых направления — <span class="green">CTV</span> и
+              <span class="green">Instream Web</span>. Каждый формат закрывает
+              свою задачу, а вместе они дают управляемый охват и качество
+            </blockquote>
+          </header>
+          <div class="inventory-wrapper">
+            <article
+              class="inventory-card"
+              aria-labelledby="inventory-ctv-title"
+            >
+              <img src="assets/images/inventory-1.png" alt="" />
+              <div class="card-body">
+                <h3 id="inventory-ctv-title">Connected TV</h3>
+                <p>
+                  Видеореклама на больших экранах: Smart TV и OTT-платформы, где
+                  пользователь максимально вовлечён в просмотр контента.
+                </p>
+                <ul>
+                  <li>Премиальные TV-платформы и приложения</li>
+                  <li>Высокий VTR и видимость ролика/li></li>
+                  <li>Brand Safe окружение и ручной подбор площадок</li>
+                  <li>Классические форматы: pre/mid/post-roll</li>
+                </ul>
+                <a class="text-link" href="#">Получить инвентарь CTV →</a>
+              </div>
+            </article>
+            <article
+              class="inventory-card"
+              aria-labelledby="inventory-web-title"
+            >
+              <img src="assets/images/inventory-2.png" alt="" />
+              <div class="card-body">
+                <h3 id="inventory-web-title">Instream Web</h3>
+                <p>
+                  Видеопоказы внутри плееров на сайтах: обзоры, трансляции,
+                  развлекательный и новостной контент.
+                </p>
+                <ul>
+                  <li>Реклама в момент максимального внимания к экрану</li>
+                  <li>Гибкий подбор площадок под бренд и аудиторию</li>
+                  <li>Оптимальное сочетание охвата и точности</li>
+                  <li>Поддержка основных видеоформатов</li>
+                </ul>
+                <a class="text-link" href="#">Получить инвентарь WEB →</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section benefits" id="benefits">
+        <div class="container">
+          <header class="section-header">
+            <h2>Почему с нами удобно работать</h2>
+            <blockquote class="inventory-blockquote main-text">
+              Мы строим сотрудничество так, чтобы и брендам, и агентствам было
+              понятно, где крутится реклама и какие результаты она даёт.
+            </blockquote>
+          </header>
+          <div class="benefits-grid">
+            <article class="benefit-card">
+              <div class="benefit-card__content">
+                <h3>Фокус на видеорекламе</h3>
+                <p>
+                  Мы глубоко погружены в специфику CTV и Instream Web и
+                  используем это в настройке кампаний.
+                </p>
+              </div>
+              <img
+                class="benefit-card__icon"
+                src="assets/benefits/benefit-1.svg"
+                alt="Иконка видеореклама"
+              />
+            </article>
+            <article class="benefit-card">
+              <div class="benefit-card__content">
+                <h3>Премиальные площадки</h3>
+                <p>
+                  Работаем с отобранной сеткой партнёров, чтобы обеспечить
+                  безопасное и уместное окружение.
+                </p>
+              </div>
+              <img
+                class="benefit-card__icon"
+                src="assets/benefits/benefit-2.svg"
+                alt="Иконка премиальные площадки"
+              />
+            </article>
+            <article class="benefit-card">
+              <div class="benefit-card__content">
+                <h3>Brand-safe подход</h3>
+                <p>
+                  Следим за контентом, в котором живёт реклама, и используем
+                  инструменты контроля качества.
+                </p>
+              </div>
+              <img
+                class="benefit-card__icon"
+                src="assets/benefits/benefit-3.svg"
+                alt="Иконка brand-safe"
+              />
+            </article>
+            <article class="benefit-card">
+              <div class="benefit-card__content">
+                <h3>Прозрачная отчётность</h3>
+                <p>
+                  Даём понятную картину по показам, площадкам и ключевым
+                  метрикам эффективности.
+                </p>
+              </div>
+              <img
+                class="benefit-card__icon"
+                src="assets/benefits/benefit-4.svg"
+                alt="Иконка прозрачная отчётность"
+              />
+            </article>
+            <article class="benefit-card">
+              <div class="benefit-card__content">
+                <h3>Гибкость под задачи</h3>
+                <p>
+                  Подстраиваемся под KPI: охват, узнаваемость, досмотры,
+                  бренд-метрики.
+                </p>
+              </div>
+              <img
+                class="benefit-card__icon"
+                src="assets/benefits/benefit-5.svg"
+                alt="Иконка гибкость под задачи"
+              />
+            </article>
+            <article class="benefit-card">
+              <div class="benefit-card__content">
+                <h3>Живая поддержка</h3>
+                <p>
+                  С вами команда, которая понимает рынок, продукт и может
+                  подсказать оптимальный путь.
+                </p>
+              </div>
+              <img
+                class="benefit-card__icon"
+                src="assets/benefits/benefit-6.svg"
+                alt="Иконка живая поддержка"
+              />
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section audience">
+        <div class="container">
+          <header class="section-header">
+            <h2>Для кого</h2>
+            <blockquote class="inventory-blockquote main-text">
+              Мы работаем с теми, для кого важно качество видеосреды и
+              управляемый результат.
+            </blockquote>
+          </header>
+          <div class="audience-grid">
+            <article>
+              <h3>Бренды</h3>
+              <p>
+                Укрепление имиджа и узнаваемости за счёт премиальной видеосреды.
+              </p>
+            </article>
+            <article>
+              <h3>Digital-агентства</h3>
+              <p>
+                Надёжный источник видеотрафика для клиентов с прозрачной моделью
+                работы.
+              </p>
+            </article>
+            <article>
+              <h3>Платформы</h3>
+              <p>
+                Расширение собственных видеопродуктов за счёт CTV и Instream Web
+                инвентаря.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section steps">
+        <div class="container">
+          <header class="section-header">
+            <h2>Как начинается сотрудничество</h2>
+            <blockquote class="inventory-blockquote main-text">
+              Простой и понятный процесс — от постановки задачи до финального
+              отчета.
+            </blockquote>
+          </header>
+          <div class="steps-grid">
+            <article class="step-card">
+              <div class="step-card__content">
+                <h3>Запрос и цели</h3>
+                <p>Вы рассказываете о бренде, аудитории и KPI кампании.</p>
+              </div>
+              <img
+                class="step-card__icon"
+                src="assets/icons/step-1.svg"
+                alt="Шаг 1"
+              />
+            </article>
+            <article class="step-card">
+              <div class="step-card__content">
+                <h3>Подбор инвентаря</h3>
+                <p>Предлагаем комбинацию CTV и Instream Web под задачу.</p>
+              </div>
+              <img
+                class="step-card__icon"
+                src="assets/icons/step-2.svg"
+                alt="Шаг 2"
+              />
+            </article>
+            <article class="step-card">
+              <div class="step-card__content">
+                <h3>Запуск кампании</h3>
+                <p>Согласуем план, подключаем трекинг и запускаем.</p>
+              </div>
+              <img
+                class="step-card__icon"
+                src="assets/icons/step-3.svg"
+                alt="Шаг 3"
+              />
+            </article>
+            <article class="step-card">
+              <div class="step-card__content">
+                <h3>Оптимизация и отчёт</h3>
+                <p>
+                  Ведём оптимизацию и фиксируем результаты в удобном отчёте.
+                </p>
+              </div>
+              <img
+                class="step-card__icon"
+                src="assets/icons/step-4.svg"
+                alt="Шаг 4"
+              />
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="form" class="section cta" aria-labelledby="cta-title">
+        <div class="container">
+          <div class="cta-card">
+            <header class="cta-card__header">
+              <h2 id="cta-title">Запросить инвентарь Duty Web</h2>
+              <p>
+                Расскажите о своей задаче — мы предложим, как использовать CTV и
+                Instream Web для достижения ваших KPI.
+              </p>
+            </header>
+            <form class="cta-form">
+              <label class="cta-form__field cta-form__field-50">
+                <span class="sr-only">Имя</span>
+                <input type="text" name="name" placeholder="Имя" />
+              </label>
+              <label class="cta-form__field cta-form__field-50">
+                <span class="sr-only">Email</span>
+                <input type="email" name="email" placeholder="Email" />
+              </label>
+              <label class="cta-form__field cta-form__field--full">
+                <span class="sr-only">Комментарий</span>
+                <textarea
+                  name="comment"
+                  rows="4"
+                  placeholder="Опишите задачу, аудиторию и KPI кампании"
+                ></textarea>
+              </label>
+              <button class="cta-form__submit" type="submit">
+                Оставить заявку
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong class="footer-logo">Duty web</strong>
+          <p>© Duty Web 2025</p>
+        </div>
+        <p>ООО ДИДЖИТАЛ-ИТ</p>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

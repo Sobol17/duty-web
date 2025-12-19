@@ -1,0 +1,32 @@
+<svg width="1237" height="800" viewBox="0 0 1237 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_f_2015_2)">
+<path d="M378.422 371.566C335.663 462.869 498.075 728.705 139.378 684.136C122.049 670.884 215.025 520.198 347.045 347.57C479.066 174.943 600.137 45.7432 617.466 58.9955C634.794 72.2479 421.18 280.263 378.422 371.566Z" fill="#3BBE1E"/>
+</g>
+<g filter="url(#filter1_f_2015_2)">
+<path d="M1037.95 609.721C975.281 694.194 898.84 743.652 867.211 720.189C835.583 696.725 911.074 652.461 973.739 567.988C1036.4 483.514 1062.52 390.82 1094.14 414.283C1125.77 437.747 1100.61 525.247 1037.95 609.721Z" fill="#3BBE1E"/>
+</g>
+<g filter="url(#filter2_f_2015_2)">
+<ellipse cx="702.011" cy="431.759" rx="398.248" ry="230.458" transform="rotate(-30.0131 702.011 431.759)" fill="url(#paint0_linear_2015_2)"/>
+</g>
+<defs>
+<filter id="filter0_f_2015_2" x="0.000289917" y="-79.2394" width="755.763" height="905.672" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="68.65" result="effect1_foregroundBlur_2015_2"/>
+</filter>
+<filter id="filter1_f_2015_2" x="731.263" y="282.089" width="505.042" height="572.431" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="64.25" result="effect1_foregroundBlur_2015_2"/>
+</filter>
+<filter id="filter2_f_2015_2" x="184.208" y="-4.30624" width="1035.61" height="872.131" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="77.05" result="effect1_foregroundBlur_2015_2"/>
+</filter>
+<linearGradient id="paint0_linear_2015_2" x1="319.846" y1="450.341" x2="958.7" y2="470.711" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D9D91D"/>
+<stop offset="1" stop-color="#495506"/>
+</linearGradient>
+</defs>
+</svg>
